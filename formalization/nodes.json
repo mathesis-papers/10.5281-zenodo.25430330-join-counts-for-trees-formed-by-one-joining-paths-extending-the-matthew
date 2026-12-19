@@ -1,0 +1,189 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:pinzon-et-al-2026-one-joined-path-trees:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "914f3edc9ed058836d4def81f6515e59ec36539b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/914f3edc9ed058836d4def81f6515e59ec36539b/D5/S3/Combinatorics/Graph/LinearForests/OneJoinedPathTrees.lean"
+      },
+      "lineage": "collected:pinzon-et-al-2026-one-joined-path-trees:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "pinzon-et-al-2026-one-joined-path-trees",
+      "scope": "in_scope",
+      "statement": "Let $T$ be a tree and $m\\in\\{1,2\\}$. A set $C$ of edges is exactly the set\nof joins of a chain with minimum allowed block order $m$ if and only if\n$C$ lies on one simple path of $T$ and the following conditions hold at\neach vertex. Write $c$ for the number of incident edges in $C$ and $r$ for\nthe degree after deleting $C$. Then\n\\[\n\\begin{array}{lll}\nm=2 & 1\\le r\\le 2, & c\\le 1,\\\\\nm=1 & 0\\le r\\le 2, & c=2\\ \\Longrightarrow\\ r=0.\n\\end{array}\n\\]\nRequiring an actual join amounts to requiring $C\\ne\\varnothing$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Join counts for trees formed by one-joining paths. Extending the Matthew-Eucaristo solution to the question of Pinzon, Pragel, Roberts, Marshall and Strain",
+      "toolchain": null,
+      "version": 2,
+      "work": "pinzon-et-al-2026-one-joined-path-trees"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:pinzon-et-al-2026-one-joined-path-trees:2:s2",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "914f3edc9ed058836d4def81f6515e59ec36539b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/914f3edc9ed058836d4def81f6515e59ec36539b/D5/S3/Combinatorics/Graph/LinearForests/OneJoinedPathTrees.lean"
+      },
+      "lineage": "collected:pinzon-et-al-2026-one-joined-path-trees:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "pinzon-et-al-2026-one-joined-path-trees",
+      "scope": "in_scope",
+      "statement": "The attainable join counts are all integers in the following intervals.\n\\[\n\\begin{array}{cl}\nm=1 & [q,\\,N-1-q],\\\\[2pt]\nm=2 & [q,\\,\\lfloor(N-2)/2\\rfloor].\n\\end{array}\n\\]\nThe second row has one exception. If $h$ is odd, every odd-indexed\nvertex of $H$ is marked and neither end is extendible, there is no\nchain for $m=2$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Join counts for trees formed by one-joining paths. Extending the Matthew-Eucaristo solution to the question of Pinzon, Pragel, Roberts, Marshall and Strain",
+      "toolchain": null,
+      "version": 2,
+      "work": "pinzon-et-al-2026-one-joined-path-trees"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:pinzon-et-al-2026-one-joined-path-trees:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "914f3edc9ed058836d4def81f6515e59ec36539b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/914f3edc9ed058836d4def81f6515e59ec36539b/D5/S3/Combinatorics/Graph/LinearForests/OneJoinedPathTrees.lean"
+      },
+      "lineage": "collected:pinzon-et-al-2026-one-joined-path-trees:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "pinzon-et-al-2026-one-joined-path-trees",
+      "scope": "in_scope",
+      "statement": "For an open quipu with $b$ marks, the minimum number of blocks under\neither feasible convention is $1+q$. This is also the minimum size of\nan ordinary partition into paths. In particular the sharp bounds on\nthe minimum are $1+\\lceil b/2\\rceil$ and $1+b$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Join counts for trees formed by one-joining paths. Extending the Matthew-Eucaristo solution to the question of Pinzon, Pragel, Roberts, Marshall and Strain",
+      "toolchain": null,
+      "version": 2,
+      "work": "pinzon-et-al-2026-one-joined-path-trees"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:pinzon-et-al-2026-one-joined-path-trees:2:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "914f3edc9ed058836d4def81f6515e59ec36539b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/914f3edc9ed058836d4def81f6515e59ec36539b/D5/S3/Combinatorics/Graph/LinearForests/OneJoinedPathTrees.lean"
+      },
+      "lineage": "collected:pinzon-et-al-2026-one-joined-path-trees:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "pinzon-et-al-2026-one-joined-path-trees",
+      "scope": "in_scope",
+      "statement": "With singleton blocks allowed, a tree admits a chain precisely when it\ncontains neither $K_{1,4}$ nor a subdivision of the tree obtained by\nadding two leaves to each leaf of $K_{1,3}$ as a subgraph.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Join counts for trees formed by one-joining paths. Extending the Matthew-Eucaristo solution to the question of Pinzon, Pragel, Roberts, Marshall and Strain",
+      "toolchain": null,
+      "version": 2,
+      "work": "pinzon-et-al-2026-one-joined-path-trees"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:pinzon-et-al-2026-one-joined-path-trees:2:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "914f3edc9ed058836d4def81f6515e59ec36539b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/914f3edc9ed058836d4def81f6515e59ec36539b/D5/S3/Combinatorics/Graph/LinearForests/OneJoinedPathTrees.lean"
+      },
+      "lineage": "collected:pinzon-et-al-2026-one-joined-path-trees:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "pinzon-et-al-2026-one-joined-path-trees",
+      "scope": "in_scope",
+      "statement": "For $k,j\\ge1$, in a chain of $k$ disjoint trees with $j$ distinct\nedges joining each successive pair,\nthe number of edges in excess of a spanning tree is $(j-1)(k-1)$.\nIn particular a genuine $j$-join with $j\\ge2$ cannot produce a tree.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Join counts for trees formed by one-joining paths. Extending the Matthew-Eucaristo solution to the question of Pinzon, Pragel, Roberts, Marshall and Strain",
+      "toolchain": null,
+      "version": 2,
+      "work": "pinzon-et-al-2026-one-joined-path-trees"
+    }
+  ]
+}

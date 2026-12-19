@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Join counts for trees formed by one-joining paths. Extending the Matthew-Eucaristo solution to the question of Pinzon, Pragel, Roberts, Marshall and Strain"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-19"
+version: "2"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/pinzon-et-al-2026-one-joined-path-trees?version=2"
+license: "CC-BY-4.0"
