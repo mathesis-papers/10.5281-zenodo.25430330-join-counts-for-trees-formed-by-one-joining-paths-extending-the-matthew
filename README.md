@@ -5,13 +5,15 @@
 We extend the Matthew-Eucaristo classification (December 2026, Theorem 1) for the question of Pinzon, Pragel, Roberts, Marshall and Strain (arXiv:2611.34794v1, §6, p. 9) by determining every possible number of joins in a chain of labeled paths. With singleton blocks the nonpath trees are exactly the open quipus. For blocks of order at least two, a parity obstruction on the path spanning the branch vertices decides feasibility. In either case the attainable counts form an integer interval. Its lower endpoint depends on runs of adjacent branch vertices and its upper endpoint on the longest path containing them.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25430331](https://doi.org/10.5281/zenodo.25430331)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25430330](https://doi.org/10.5281/zenodo.25430330)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [pinzon-et-al-2026-one-joined-path-trees](https://mathesis-omega-research.apps.chrono-ai.fun/papers/pinzon-et-al-2026-one-joined-path-trees?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Join counts for trees formed by one-joining paths. Extending the Matthew-Eucaristo solution to the question of Pinzon, Pragel, Roberts, Marshall and Strain. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/pinzon-et-al-2026-one-joined-path-trees?version=2
+Haobo Ma, Wenlin Zhang (2026). Join counts for trees formed by one-joining paths. Extending the Matthew-Eucaristo solution to the question of Pinzon, Pragel, Roberts, Marshall and Strain. Mathesis, version 2. https://doi.org/10.5281/zenodo.25430331
 
 ## Statement progress
 
